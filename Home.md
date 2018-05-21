@@ -48,7 +48,8 @@
 2. Copy [resources][https://github.com/ward-mattar/TechnionFormulaGUI/tree/master/resources] folder as is 
 3. Copy "Technion Formula GUI.exe"
 * Make a zip of the new folder (with same name)
-* Draft a new release using new Tag (https://github.com/ward-mattar/TechnionFormulaGUI/releases) and upload binary (drag and drop), you can add release notes: What's new? Any notes? etc.
+* Draft a new release using https://github.com/ward-mattar/TechnionFormulaGUI/releases: choose latest tag, upload binary (drag and drop), you can add release notes: What's new? Any notes? etc.
+* Publish release
 
 
 ***
