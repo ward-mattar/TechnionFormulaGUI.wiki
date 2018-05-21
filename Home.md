@@ -45,7 +45,7 @@
 * Finally build executable, you should now have "Technion Formula GUI.exe"
 * To make deliverable, make a new folder named "Technion-Formula-GUI-v1.1", with current version number, copy following items to it:
 1. Copy [lib](https://github.com/ward-mattar/TechnionFormulaGUI/tree/master/lib) folder as is (with all sub-folders) 
-2. Copy [resources][https://github.com/ward-mattar/TechnionFormulaGUI/tree/master/resources] folder as is 
+2. Copy [resources](https://github.com/ward-mattar/TechnionFormulaGUI/tree/master/resources) folder as is 
 3. Copy "Technion Formula GUI.exe"
 * Make a zip of the new folder (with same name)
 * Draft a new release using https://github.com/ward-mattar/TechnionFormulaGUI/releases: choose latest tag, upload binary (drag and drop), you can add release notes: What's new? Any notes? etc.
