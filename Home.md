@@ -31,6 +31,26 @@
 4. `Select OK. If successful you can view printed text from device and send to it`
 * Follow instructions in each project at [OS Mbed](https://os.mbed.com/users/wardm/code/) to change/deploy devices binaries
 
+### To release a new version:
+* Commit all changes to GitHub
+* Create a new tag for project, continue from current Tag number (i.e. V1_1 to V1_2 or V2_0)
+* Build JAR file for the project using NetBeans (should be found in ...\NetBeansProjects\TechnionFormulaGUI\dist)
+* Install [Launch4](http://launch4j.sourceforge.net/)
+* Using Launch4, open [/settings/release.xml](https://github.com/ward-mattar/TechnionFormulaGUI/tree/master/settings) 
+* Update the paths for the following items on your PC:
+1. Output file (desired path to for executable)
+2. Jar (path to built JAR)
+3. Icon, you can use provided one: [/resources/icon.ico](https://github.com/ward-mattar/TechnionFormulaGUI/tree/resources/icon.ico) or any other supported image
+4. In "Splash" tab, change it to: [/resources/splash.bmp](https://github.com/ward-mattar/TechnionFormulaGUI/tree/resources/splash.bmp) or any other BMP image
+* Finally build executable, you should now have "Technion Formula GUI.exe"
+* To make deliverable, make a new folder named "Technion-Formula-GUI-v1.1", with current version number, copy following items to it:
+1. Copy [lib](https://github.com/ward-mattar/TechnionFormulaGUI/tree/master/lib) folder as is (with all sub-folders) 
+2. Copy [resources][https://github.com/ward-mattar/TechnionFormulaGUI/tree/master/resources] folder as is 
+3. Copy "Technion Formula GUI.exe"
+* Make a zip of the new folder (with same name)
+* Draft a new release using new Tag (https://github.com/ward-mattar/TechnionFormulaGUI/releases) and upload binary (drag and drop), you can add release notes: What's new? Any notes? etc.
+
+
 ***
 
 ### What can it do? Now it's possible to:
