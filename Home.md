@@ -27,7 +27,7 @@
 * To use Termite, open software while device are connected:
 1. `Click Settings`
 2. `Set "Baud Rate" to 230400`
-3. `Select COM port corresponding to you device`
+3. `Select COM port corresponding to your device`
 4. `Select OK. If successful you can view printed text from device and send to it`
 * Follow instructions in each project at [OS Mbed](https://os.mbed.com/users/wardm/code/) to change/deploy devices binaries
 
